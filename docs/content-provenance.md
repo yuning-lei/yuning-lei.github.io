@@ -1,5 +1,9 @@
 # Content provenance
 
+## owner-contact-and-image-credit-2026-12-14
+
+The owner designated `contact@ylei.de` as the website contact address and requested the image credit `© 2026 Yuning Lei`. The shared profile supplies the address to both language versions and the public CVs. The featured figure and all six featured-image viewer captions use the same copyright notice. This request authorizes updating and publishing these changes.
+
 ## owner-initial-brief
 
 Source: the owner's initial website instructions in this workspace conversation (11 November 2026), reaffirmed by the owner-authored `AGENTS.md`.
@@ -45,14 +49,14 @@ All four entries are listed as **published**, following the supplied CV. No addi
 
 ## Public CV derivative
 
-The English and Chinese public CV PDFs are generated from the corresponding About pages. Both are dated **13 November 2026** and include the owner-confirmed collaboration roles on page 1 and eight teaching records with clickable course and programme links. Each includes career and education, skills, service, honors, qualifications, languages, four papers, the doctoral thesis and four conference contributions. The conference contributions appear together on page 5.
+The English and Chinese public CV PDFs are generated from the corresponding About pages. They were regenerated on **14 December 2026** with the owner-confirmed contact address `contact@ylei.de`. Their academic record date comes from the shared profile. Text and PDF link comparisons confirm the email update against the preceding versions.
 
 The mobile number, older résumé contacts, quotation, template examples and unverified presentation dates are omitted. The source PDFs/ZIP and private ICRA documents are not copied into public assets. Only the professional institution/email and owner-confirmed academic profiles/ORCID are used. The generated PDF is tagged, has page numbers, and was checked for the four paper DOIs, the HAL thesis link, updated roles/education, ORCID and all four conference contributions. Citation links are clickable PDF annotations. Text extraction confirms only the approved professional email and no phone number, email logistics, placeholder, old thesis access URL or internal verification notes. The former four-page version was visually reviewed; pages 4–5 were checked after adding ICRA, and page 5 again after adding JJCR, keeping all contributions together on the final page.
 
 | Public CV | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `public/files/yuning-lei-cv.pdf` | 384,174 | `2A9B4C591A1A90DBAA199A9D4C1ED834A5A59525A1745008D27FB085B14778CA` |
-| `public/files/yuning-lei-cv-zh.pdf` | 567,606 | `2A56E2548AD62137373CE814034851D2C071ED07837AB247F96504870C5C9F4F` |
+| `public/files/yuning-lei-cv.pdf` | 394,249 | `D19B968A18574EE7E38EBF2F4026AD3401363CD65D2F3DD8E1020473AE84828E` |
+| `public/files/yuning-lei-cv-zh.pdf` | 583,912 | `C601977157E633E52BDEADEAB6CDC0574F5275A4298FD36109B3201CD15A9377` |
 
 Source and build copies match. The generator accepts `--locale=en` (default) or `--locale=zh` and updates the selected PDF.
 

@@ -5,7 +5,7 @@ export const profile = {
   orcid: { id: '0000-0003-0711-4476', href: 'https://orcid.org/0000-0003-0711-4476' },
   department: 'Department of Computing Science',
   group: 'Microrobotics and Control Engineering (AMiR)',
-  email: 'y.lei@uol.de',
+  email: 'contact@ylei.de',
   address: ['Ammerländer Heerstraße 114–118', '26129 Oldenburg', 'Germany'],
   links: [
     { label: 'University profile', href: 'https://uol.de/en/computingscience/amir/people/dr-yuning-lei' },
